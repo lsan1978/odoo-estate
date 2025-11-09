@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<odoo>
+    <!-- Actions -->
+
+
+
+    <!-- Estate Properties Views -->
+
+    <!--List View-->
+
+    <record id="estate_property_tag_view_tree" model="ir.ui.view">
+        <field name="name">estate.property.tag.view.list</field>
+        <field name="model">estate.property.tag</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="name"/>
+            </list>
+        </field>
+    </record>
+
+    <!--Form View-->
+
+    <record id="estate_property_tag_view_form" model="ir.ui.view">
+        <field name="name">estate.property.tag.view.form</field>
+        <field name="model">estate.property.tag</field>
+        <field name="arch" type="xml">
+            <form string="Property Type Form">
+                <sheet>
+                    <div class="oe_title">
+                        <h1 style="font-size: 36px">
+                            <field name="name" nolabel="1"/>
+                        </h1>
+                    </div>
+
+
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Search View -->
+
+
+
+</odoo>

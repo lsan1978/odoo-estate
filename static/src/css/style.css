@@ -1,0 +1,10 @@
+.my-custom-class {
+    background-color: #cba5eb !important;  /* Couleur */
+    color: white !important;               /* Couleur du texte */
+    border-radius: 10px;                   /* Bordure arrondie */
+    font-family: 'Arial';                 /* Police */
+    font-size: 12px;
+    border: 2px solid #663f86;
+}
+
+

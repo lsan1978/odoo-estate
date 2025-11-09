@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<odoo>
+  
+    <!-- Menu -->
+    <menuitem id="estate_property_menu_root" name="Real Estate Thingy">
+        <menuitem id="test_first_level_menu" name="Advertisements">
+            <menuitem id="menu_action_estate_property" action="action_estate_property"/>
+            <menuitem id="menu_action2_estate_property" action="action_estate_property"/>
+
+        </menuitem>
+
+        <menuitem id="testing_first_level_menu" name="Settings">
+            <menuitem id="menu_action3_estate_property" action="action_estate_property_types"/>
+            <menuitem id="menu_action4_estate_property" action="action_estate_property_tags"/>
+        </menuitem>
+    </menuitem>
+
+</odoo>

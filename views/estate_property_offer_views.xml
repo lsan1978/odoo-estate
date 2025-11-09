@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<odoo>
+    <!-- Actions -->
+
+    
+
+    <!-- Estate Properties Views -->
+
+    <!--List View-->
+
+    <record id="estate_property_offer_view_list" model="ir.ui.view">
+    <field name="name">estate.property.offer.view.list</field>
+    <field name="model">estate.property.offer</field>
+    <field name="arch" type="xml">
+        <list editable="bottom"
+              decoration-success='["status", "=", "accepted"]'
+              decoration-danger='["status", "=", "refused"]'>
+            <field name="price"/>
+            <field name="partner_id"/>
+            <field name="create_date"/>
+            <field name="validity"/>
+            <field name="date_deadline"/>
+            <button name="action_accept_offer" type="object" icon="fa-check" title="Accept"/>
+            <button name="action_refuse_offer" type="object" icon="fa-times" title="Refuse"/>
+            <field name="status" invisible="1"/>
+        </list>
+    </field>
+</record>
+
+    <!--Form View-->
+
+    <record id="estate_property_offer_view_form" model="ir.ui.view">
+        <field name="name">estate.property.offer.view.form</field>
+        <field name="model">estate.property.offer</field>
+        <field name="arch" type="xml">
+            <form string="Property Offer Form">
+                <sheet>
+                    <group>
+                        <field name="price"/>
+                        <field name="partner_id"/>
+                        <field name="create_date"/>
+                        <field name="validity"/>
+                        <field name="date_deadline"/>
+                        <field name="status"/>
+                        <field name="property_type_id"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Search View -->
+
+
+
+</odoo>

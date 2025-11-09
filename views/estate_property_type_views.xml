@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<odoo>
+    <!-- Actions -->
+
+
+
+    <!-- Estate Properties Views -->
+
+    <!--List View-->
+
+    <record id="estate_property_type_view_tree" model="ir.ui.view">
+        <field name="name">estate.property.type.view.list</field>
+        <field name="model">estate.property.type</field>
+        <field name="arch" type="xml">
+            <list string="Property types list">
+                <field name="sequence" widget="handle"/>
+                <field name="name" readonly="1"/>
+
+            </list>
+
+        </field>
+    </record>
+
+    <!--Form View-->
+
+    <record id="estate_property_type_view_form" model="ir.ui.view">
+        <field name="name">estate.property.type.view.form</field>
+        <field name="model">estate.property.type</field>
+        <field name="arch" type="xml">
+            <form string="Property Type Form">
+
+                <sheet>
+
+                    <div class="oe_button_box" name="button_box">
+                        <button name="%(estate.action_estate_property_offers)d" 
+                                type="action" icon="fa-money" 
+                                class="oe_stat_button" 
+                                modifiers='{}'>
+                            <field name="offer_count" widget="statinfo" nolabel="1"/>
+                            <span>Offer(s)</span>
+                        </button>
+                    </div>
+
+                    <div class="oe_title">
+                        <h1 style="font-size: 36px">
+                            <field name="name" nolabel="1"/>
+                        </h1>
+                    </div>
+                    <field name="properties_ids">
+                        <list>
+                            <field name="name"/>
+                            <field name="expected_price"/>
+                            <field name="state"/>
+                        </list>
+                    </field>
+
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Search View -->
+
+
+
+</odoo>
